@@ -148,6 +148,12 @@ variable "public_network_access_enabled" {
   type        = bool
 }
 
+variable "ip_range_filter" {
+  description = "(Optional) A set of IP addresses or IP address ranges in CIDR form to be included as the allowed list of client IPs for a given database account."
+  type        = set(string)
+  default     = null # {}
+}
+
 variable "enabled" {
   description = "(Optional) Enable the creation of this Cosmos DB account."
   type        = bool

@@ -31,6 +31,8 @@ resource "azurerm_cosmosdb_account" "cosmosdb_account" {
   # https://docs.bridgecrew.io/docs/ensure-that-azure-cosmos-db-disables-public-network-access
   public_network_access_enabled = var.public_network_access_enabled
 
+  ip_range_filter = var.ip_range_filter
+
   consistency_policy {
     consistency_level       = var.consistency_policy_consistency_level
     max_interval_in_seconds = var.consistency_policy_max_interval_in_seconds
