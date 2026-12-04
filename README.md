@@ -33,7 +33,7 @@ git fetch --all --tags --prune --prune-tags \
 
 | Name | Version |
 |------|---------|
-| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | 4.42.0 |
+| <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) | 4.81.0 |
 
 ## Modules
 
@@ -66,6 +66,7 @@ No modules.
 | <a name="input_geo_location_failover_priority"></a> [geo\_location\_failover\_priority](#input\_geo\_location\_failover\_priority) | (Optional) The failover priority of the region. A failover priority of `0` indicates a write region. The maximum value for a failover priority = (total number of regions - 1). Failover priority values must be unique for each of the regions in which the database account exists. Changing this causes the location to be re-provisioned and cannot be changed for the location with failover priority `0`. | `number` | `0` | no |
 | <a name="input_geo_location_location"></a> [geo\_location\_location](#input\_geo\_location\_location) | (Optional) The name of the Azure region to host replicated data. | `string` | `""` | no |
 | <a name="input_geo_location_zone_redundant"></a> [geo\_location\_zone\_redundant](#input\_geo\_location\_zone\_redundant) | (Optional) Should zone redundancy be enabled for this region? Defaults to `false`. | `bool` | `false` | no |
+| <a name="input_ip_range_filter"></a> [ip\_range\_filter](#input\_ip\_range\_filter) | (Optional) A set of IP addresses or IP address ranges in CIDR form to be included as the allowed list of client IPs for a given database account. | `set(string)` | `null` | no |
 | <a name="input_key_vault_key_id"></a> [key\_vault\_key\_id](#input\_key\_vault\_key\_id) | (Optional) A versionless Key Vault Key ID for CMK encryption. Changing this forces a new resource to be created. | `string` | `null` | no |
 | <a name="input_kind"></a> [kind](#input\_kind) | (Optional) Specifies the Kind of CosmosDB to create. Possible values are GlobalDocumentDB and MongoDB. Defaults to GlobalDocumentDB. Changing this forces a new resource to be created. | `string` | `"GlobalDocumentDB"` | no |
 | <a name="input_local_authentication_disabled"></a> [local\_authentication\_disabled](#input\_local\_authentication\_disabled) | (Optional) Disable local authentication and ensure only MSI and AAD can be used exclusively for authentication. Defaults to `false`. Can be set only when using the SQL API. | `bool` | `false` | no |
